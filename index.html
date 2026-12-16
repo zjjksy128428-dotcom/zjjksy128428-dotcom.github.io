@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rui Feng — GeoAI &amp; Spatiotemporal Modeling</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-row">
+      <a class="brand" href="#">Rui Feng</a>
+      <nav class="nav-links">
+        <a href="#research">Research</a>
+        <a href="#projects">Projects</a>
+        <a href="#publications">Publications</a>
+        <a href="#background">Background</a>
+        <a href="mailto:whu_fr@whu.edu.cn">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">GeoAI Researcher &amp; Spatial Data Scientist</p>
+          <h1>Geographic Regularities as Inductive Biases for Transferable &amp; Explainable GeoAI</h1>
+          <p class="lead">
+            M.S. in Cartography &amp; GIS from <strong>LIESMARS, Wuhan University</strong> (GPA 3.53/4.0, 89/100) and B.S. in GIS from <strong>Lanzhou University</strong> (Ranked 1/40). My work integrates fluid-mechanics-inspired mobility modeling, spatiotemporal deep architectures, and rigorous statistical falsification.
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#projects">Explore Projects</a>
+            <a class="btn secondary" href="https://github.com/zjjksy128428-dotcom" target="_blank" rel="noopener">GitHub Profile</a>
+            <a class="btn ghost" href="mailto:whu_fr@whu.edu.cn">whu_fr@whu.edu.cn</a>
+          </div>
+        </div>
+        <aside class="hero-card">
+          <h3>Quick Profile</h3>
+          <ul>
+            <li><strong>Core Focus:</strong> Explainable GeoAI, Urban Mobility, Cross-City OOD Transfer, MAUP</li>
+            <li><strong>Key Methods:</strong> Flow Force Model (FFM), Spatiotemporal Graph Transformers, Phys-Mamba, SHAP</li>
+            <li><strong>Engineering:</strong> C++, Python (PyTorch, SciPy, DuckDB), ArcPy, Enterprise AI Systems</li>
+            <li><strong>Language:</strong> English (IELTS 7.0), Chinese (Native)</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="research" class="section alt">
+      <div class="container">
+        <h2>Research Trajectory</h2>
+        <div class="cards-3">
+          <article class="card">
+            <span class="tag">01 · Physics-Inspired Theory</span>
+            <h3>Spatiotemporal Flow Force Model</h3>
+            <p>Formulated intra-urban source/sink human mobility forces via fluid mechanics in <em>Cities</em> (2024), explaining directional flow convergence where classical gravity and radiation models fall short.</p>
+          </article>
+          <article class="card">
+            <span class="tag">02 · Deep Spatiotemporal Models</span>
+            <h3>Physics-Informed Transformers &amp; Mamba</h3>
+            <p>Fused dynamic physical edge interactions and flux-conservation priors with Graph Transformers and State-Space Models, testing causal multi-region generalization against spatial null models.</p>
+          </article>
+          <article class="card">
+            <span class="tag">03 · PhD Direction</span>
+            <h3>Learnable Geographic Priors</h3>
+            <p>Investigating how contested, scale-dependent geographic regularities can act as learnable inductive biases—rather than rigid rules—to boost OOD transfer and black-box interpretability.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h2>Featured Research &amp; Engineering Repositories</h2>
+
+        <article class="project-row">
+          <div class="project-info">
+            <div class="project-meta">C++ · OpenCV · ESRI Shapefile · <em>Cities</em> (2024)</div>
+            <h3>1. Spatiotemporal Flow Force Model (C++ Implementation)</h3>
+            <p>Official C++ codebase implementing trajectory ingestion, HDOP filtering, road-network map matching, spatial clustering, and rasterized flow-field computation on 13&times;13 urban grids.</p>
+            <div class="project-links">
+              <a href="https://github.com/zjjksy128428-dotcom/flow-force-model-cpp" target="_blank" rel="noopener">View Repository &rarr;</a>
+              <a href="https://doi.org/10.1016/j.cities.2023.104691" target="_blank" rel="noopener">Paper DOI</a>
+            </div>
+          </div>
+          <div class="project-media">
+            <img src="assets/source_sink_potential.png" alt="Source-Sink Potential Flow Field" />
+          </div>
+        </article>
+
+        <article class="project-row reverse">
+          <div class="project-info">
+            <div class="project-meta">Python · PyTorch · SciPy · Ongoing Research</div>
+            <h3>2. Physics-Informed Spatiotemporal GeoAI &amp; Diagnostics</h3>
+            <p>Structured 5-stage research suite covering multi-scale flow-field construction, Helmholtz decomposition, spatial null-model falsification, and physics-informed Spatiotemporal Transformer / Phys-Mamba experiments across multiple urban regions.</p>
+            <div class="project-links">
+              <a href="https://github.com/zjjksy128428-dotcom/PhysFFM" target="_blank" rel="noopener">View Repository &rarr;</a>
+            </div>
+          </div>
+          <div class="project-media">
+            <img src="assets/phys_mamba_fvm_architecture.png" alt="Phys-Mamba FVM Architecture" />
+          </div>
+        </article>
+
+        <article class="project-row">
+          <div class="project-info">
+            <div class="project-meta">C# (ThomasGIS) · Python · STL · Random Forest · SHAP</div>
+            <h3>3. Built Environment &amp; Mobility Flow Vector Variations</h3>
+            <p>End-to-end interpretable urban mobility pipeline combining C# POI/land-use spatial extraction, STL trend-seasonal decomposition, multi-seed Random Forest regression across 14 built-environment features, and SHAP attribution.</p>
+            <div class="project-links">
+              <a href="https://github.com/zjjksy128428-dotcom/mobility-built-env-shap" target="_blank" rel="noopener">View Repository &rarr;</a>
+            </div>
+          </div>
+          <div class="project-media">
+            <img src="assets/final_causal1_multiregion_5min.png" alt="Multi-Region &amp; Context-Dependent Evaluation" />
+          </div>
+        </article>
+
+        <article class="project-row reverse">
+          <div class="project-info">
+            <div class="project-meta">Python · DuckDB · Econometrics · Package</div>
+            <h3>4. Spec-Vol Quant: Idiosyncratic Volatility Factor Pipeline</h3>
+            <p>Clean, installable Python package (<code>src/quant_infra</code>) implementing Fama–French 4-factor OLS residual modeling with strict anti-look-ahead grouping, Rank IC / decile evaluation, and cost-aware portfolio simulation.</p>
+            <div class="project-links">
+              <a href="https://github.com/zjjksy128428-dotcom/spec-vol-quant" target="_blank" rel="noopener">View Repository &rarr;</a>
+            </div>
+          </div>
+          <div class="project-media">
+            <img src="assets/source_sink_potential.png" alt="Quantitative Spatial &amp; Factor Analytics" />
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="publications" class="section alt">
+      <div class="container">
+        <h2>Selected Publications</h2>
+        <ol class="pub-list">
+          <li>
+            Fang, Z.*, <strong>Feng, R.</strong>, &amp; Wang, Z. (2024). Spatiotemporal flow force model of source/sink human mobilities within city. <em>Cities</em>, 145, 104691.
+            <a href="https://doi.org/10.1016/j.cities.2023.104691" target="_blank" rel="noopener">doi:10.1016/j.cities.2023.104691</a>
+            <span class="badge">JCR Q1 · IF 6.0</span>
+          </li>
+          <li>
+            Wang, Z., Fang, Z.*, &amp; <strong>Feng, R.</strong> (2025). Framework for predicting the spatial distribution of green algae blooms utilizing historical GOCI and MODIS imagery. <em>Marine Environmental Research</em>, 107016.
+            <a href="https://doi.org/10.1016/j.marenvres.2025.107016" target="_blank" rel="noopener">doi:10.1016/j.marenvres.2025.107016</a>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="background" class="section">
+      <div class="container">
+        <h2>Education &amp; Experience</h2>
+        <div class="timeline">
+          <div class="tl-item">
+            <span class="tl-date">07/2024 – Present</span>
+            <h3>Data &amp; AI Systems Engineer</h3>
+            <p>Information Center — Managing production databases, enterprise information systems, and an AI-based intelligent customer service project.</p>
+          </div>
+          <div class="tl-item">
+            <span class="tl-date">09/2021 – 06/2024</span>
+            <h3>M.S. in Cartography &amp; GIS · Wuhan University (LIESMARS)</h3>
+            <p>Supervised by Prof. Zhixiang Fang (GPA 3.53/4.0, 89/100). Thesis: <em>Construction and Prediction of Spatiotemporal Flow Force Model for Urban Mobility Flow under Source–Sink Scenarios</em>.</p>
+          </div>
+          <div class="tl-item">
+            <span class="tl-date">09/2017 – 06/2021</span>
+            <h3>B.S. in Geographic Information Science · Lanzhou University</h3>
+            <p>Ranked 1/40 (Top 3%, 88.6/100). National Scholarship (Top 2%), Outstanding Graduate (Top 2%), First Prize in Provincial Mathematics Competition.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Rui Feng &middot; <a href="mailto:whu_fr@whu.edu.cn">whu_fr@whu.edu.cn</a> &middot; <a href="https://github.com/zjjksy128428-dotcom" target="_blank" rel="noopener">GitHub</a></p>
+    </div>
+  </footer>
+</body>
+</html>
